@@ -4,6 +4,7 @@
     "leaderName": "Takeshi Hongo",
     "adjective": ["Showa Rider"],
     "preferredVictoryType": "Domination",
+    "unique": "MANIFEST_DESTINY",
     "startIntroPart1": "A new generation has inherited the will to protect humanity.",
     "startIntroPart2": "Our strength comes from courage, discipline, and the bonds between Riders.",
     "declaringWar": "We will stand against any force that threatens humanity!",
@@ -22,6 +23,7 @@
     "leaderName": "Yusuke Godai",
     "adjective": ["Heisei Phase One"],
     "preferredVictoryType": "Scientific",
+    "unique": "MANIFEST_DESTINY",
     "startIntroPart1": "Humanity can create a better future through understanding.",
     "startIntroPart2": "We seek knowledge not for conquest, but to protect everyday smiles.",
     "declaringWar": "If you threaten innocent lives, we will stop you!",
@@ -33,13 +35,14 @@
     "tradeRequest": "Knowledge and goodwill should be shared.",
     "outerColor": [145, 36, 42],
     "innerColor": [235, 235, 225],
-    "cities": ["Kurumizawa", "Nagano Research Center", "H臨海 District", "Miracle World", "Kanto Science Campus"]
+    "cities": ["Kurumizawa", "Nagano Research Center", "Hikarigaoka District", "Miracle World", "Kanto Science Campus"]
   },
   {
     "name": "Kamen Rider: Heisei Phase Two",
     "leaderName": "Shotaro Hidari",
     "adjective": ["Heisei Phase Two"],
     "preferredVictoryType": "Cultural",
+    "unique": "MANIFEST_DESTINY",
     "startIntroPart1": "A city is protected by the people who call it home.",
     "startIntroPart2": "Our strength lies in cooperation, ingenuity, and the search for truth.",
     "declaringWar": "The truth will come to light. We will defend this city!",
